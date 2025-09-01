@@ -1,0 +1,8 @@
+cd/c/Users/András/Desktop/CRIO_Labview_Project
+
+git config user.name "......"           <---- felhasználó  beállítás (opcionális)
+git config user.email "......"           <---- felhasználó  beállítás (opcionális)
+
+git add .
+git commit -m ".............."
+git push
