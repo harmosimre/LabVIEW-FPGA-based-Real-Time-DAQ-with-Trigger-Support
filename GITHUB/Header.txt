@@ -1,0 +1,29 @@
+Header:
+Index	Name	Explanation	Unit
+1	Channel Setup (Scope)	-
+2	Vertical Coupling (1-AC; 0-DC)	-
+3	Sample Rate (Scope)	[Sample/s]
+4	Noise Measurement Mode (1-Current; 0-Voltage)	-
+5	Amplifier Gain (Ch0 - Ch1)	-
+6	Resistance Series (Ch0 - Ch1)	Ohm
+7	Agilent Offset	mV
+8	Card Offset	mV
+9	Bias Division
+10	Agilent Length	(always 0)	s
+11	Wait Time	(not in use)	ms
+12	Filter On	(1-On; 0-Off)	-
+13	Amplifier Gain	(Ch0 - Ch1)	-
+14	0
+15	0
+16	0
+17	0
+18	0
+19	0
+20	3
+21	Measurement Length		s
+22	Number of Segments	
+----------------------------------------------
+23	Endpoint Number
+24	Start Point Value		V
+25	End Point Value		V
+----------------------------------------------		Repeat For Each Segment
