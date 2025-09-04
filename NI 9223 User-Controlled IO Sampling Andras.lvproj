@@ -1202,6 +1202,8 @@ InactivityTimeout 60
 		<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
 		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		<Item Name="RT Main_no_rt_fifo.vi" Type="VI" URL="../RT Main_no_rt_fifo.vi"/>
+		<Item Name="Amplify Selected Channel.vi" Type="VI" URL="../Amplify Selected Channel.vi"/>
+		<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="BuildHelpPath.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/BuildHelpPath.vi"/>
