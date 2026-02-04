@@ -49,6 +49,7 @@ This example needs to be compiled for a specific FPGA target before use.
 
 For information on moving this example to another FPGA target, refer to ni.com/info and enter info code fpgaex.</Property>
 	<Item Name="My Computer" Type="My Computer">
+		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.control.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="server.tcp.enabled" Type="Bool">false</Property>
@@ -60,6 +61,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Network Stream Reader N Elements_no_loop.vi" Type="VI" URL="../Network Stream Reader N Elements_no_loop.vi"/>
 		<Item Name="Sparsify Array.vi" Type="VI" URL="../Sparsify Array.vi"/>
+		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -67,7 +69,9 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 				<Item Name="Write Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (string).vi"/>
 				<Item Name="Write Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet.vi"/>
 				<Item Name="Write Spreadsheet String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Spreadsheet String.vi"/>
+				<Item Name="NI_AALPro.lvlib" Type="Library" URL="/&lt;vilib&gt;/Analysis/NI_AALPro.lvlib"/>
 			</Item>
+			<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
@@ -1278,6 +1282,7 @@ InactivityTimeout 60
 		<Item Name="Amplify Selected Channel.vi" Type="VI" URL="../Amplify Selected Channel.vi"/>
 		<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
 		<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
+		<Item Name="RT Main.vi" Type="VI" URL="../RT Main.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Error Cluster From Error Code.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Cluster From Error Code.vi"/>
