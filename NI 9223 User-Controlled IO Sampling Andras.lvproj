@@ -1298,6 +1298,7 @@ InactivityTimeout 60
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
 			<Item Name="NI9223User-Contr_FPGATarget_FPGA Main_GVefQk7LDsA.lvbitx" Type="Document" URL="../FPGA Bitfiles/NI9223User-Contr_FPGATarget_FPGA Main_GVefQk7LDsA.lvbitx"/>
+			<Item Name="NI9223User-Contr_FPGATarget_Test2_GVefQk7LDsA.lvbitx" Type="Document" URL="../FPGA Bitfiles/NI9223User-Contr_FPGATarget_Test2_GVefQk7LDsA.lvbitx"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
