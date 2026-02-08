@@ -72,6 +72,8 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 				<Item Name="NI_AALPro.lvlib" Type="Library" URL="/&lt;vilib&gt;/Analysis/NI_AALPro.lvlib"/>
 			</Item>
 			<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
+			<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
+			<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
