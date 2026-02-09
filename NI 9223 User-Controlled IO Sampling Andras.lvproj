@@ -62,6 +62,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Network Stream Reader N Elements_no_loop.vi" Type="VI" URL="../Network Stream Reader N Elements_no_loop.vi"/>
 		<Item Name="Sparsify Array.vi" Type="VI" URL="../Sparsify Array.vi"/>
 		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
+		<Item Name="Sparsify 4 Array.vi" Type="VI" URL="../Sparsify 4 Array.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -80,6 +81,9 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 			<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
 			<Item Name="Function Generator.vi" Type="VI" URL="../Function Generator.vi"/>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
+			<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
+			<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
+			<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
