@@ -63,6 +63,15 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Sparsify Array.vi" Type="VI" URL="../Sparsify Array.vi"/>
 		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
 		<Item Name="Sparsify 4 Array.vi" Type="VI" URL="../Sparsify 4 Array.vi"/>
+		<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
+		<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
+		<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
+		<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
+		<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
+		<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
+		<Item Name="Function Generator.vi" Type="VI" URL="../Function Generator.vi"/>
+		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
+		<Item Name="Sparsify PSD.vi" Type="VI" URL="../Sparsify PSD.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -75,15 +84,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 				<Item Name="NI_AALBase.lvlib" Type="Library" URL="/&lt;vilib&gt;/Analysis/NI_AALBase.lvlib"/>
 				<Item Name="NI_MAPro.lvlib" Type="Library" URL="/&lt;vilib&gt;/measure/NI_MAPro.lvlib"/>
 			</Item>
-			<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
-			<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
-			<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
-			<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
-			<Item Name="Function Generator.vi" Type="VI" URL="../Function Generator.vi"/>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
-			<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
-			<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
-			<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
