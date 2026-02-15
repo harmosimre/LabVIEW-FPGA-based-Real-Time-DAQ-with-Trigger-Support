@@ -60,7 +60,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Network Stream Reader N Elements_no_loop.vi" Type="VI" URL="../Network Stream Reader N Elements_no_loop.vi"/>
-		<Item Name="Sparsify Array.vi" Type="VI" URL="../Sparsify Array.vi"/>
+		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
 		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
 		<Item Name="Sparsify 4 Array.vi" Type="VI" URL="../Sparsify 4 Array.vi"/>
 		<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
@@ -72,6 +72,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Function Generator.vi" Type="VI" URL="../Function Generator.vi"/>
 		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		<Item Name="Sparsify PSD.vi" Type="VI" URL="../Sparsify PSD.vi"/>
+		<Item Name="Build Filename from Parameters.vi" Type="VI" URL="../Build Filename from Parameters.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -1297,7 +1298,7 @@ InactivityTimeout 60
 		<Item Name="FXP to DBL.vi" Type="VI" URL="../FXP to DBL.vi"/>
 		<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
 		<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
-		<Item Name="Sparsify Array.vi" Type="VI" URL="../Sparsify Array.vi"/>
+		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
 		<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
 		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		<Item Name="RT Main_no_rt_fifo.vi" Type="VI" URL="../RT Main_no_rt_fifo.vi"/>
