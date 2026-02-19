@@ -59,7 +59,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Network Stream Reader N Elements_no_loop.vi" Type="VI" URL="../Network Stream Reader N Elements_no_loop.vi"/>
+		<Item Name="PC Main legacy.vi" Type="VI" URL="../PC Main legacy.vi"/>
 		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
 		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
 		<Item Name="Sparsify 4 Array.vi" Type="VI" URL="../Sparsify 4 Array.vi"/>
@@ -1366,7 +1366,7 @@ InactivityTimeout 60
 		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
 		<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
 		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
-		<Item Name="RT Main_no_rt_fifo.vi" Type="VI" URL="../RT Main_no_rt_fifo.vi"/>
+		<Item Name="RT Main legacy.vi" Type="VI" URL="../RT Main legacy.vi"/>
 		<Item Name="Amplify Selected Channel.vi" Type="VI" URL="../Amplify Selected Channel.vi"/>
 		<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
 		<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
