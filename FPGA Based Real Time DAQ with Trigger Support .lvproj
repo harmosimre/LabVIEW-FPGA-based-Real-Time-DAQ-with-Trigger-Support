@@ -73,6 +73,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
 		<Item Name="Sparsify PSD.vi" Type="VI" URL="../Sparsify PSD.vi"/>
 		<Item Name="Build Filename from Parameters.vi" Type="VI" URL="../Build Filename from Parameters.vi"/>
+		<Item Name="Read File.vi" Type="VI" URL="../Read File.vi"/>
 		<Item Name="Read Parameters From File.vi" Type="VI" URL="../Read Parameters From File.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
