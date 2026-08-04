@@ -64,8 +64,10 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="PC Main Continuous.vi" Type="VI" URL="../PC Main Continuous.vi"/>
 		<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
 		<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
+		<Item Name="Binary File Write.vi" Type="VI" URL="../Binary File Write.vi"/>
 		<Item Name="Build Filename from Parameters.vi" Type="VI" URL="../Build Filename from Parameters.vi"/>
 		<Item Name="Channel to Display.vi" Type="VI" URL="../Channel to Display.vi"/>
+		<Item Name="Channel to Display Continuous.vi" Type="VI" URL="../Channel to Display Continuous.vi"/>
 		<Item Name="Channel to Display Converter.vi" Type="VI" URL="../Channel to Display Converter.vi"/>
 		<Item Name="Channel to Save.vi" Type="VI" URL="../Channel to Save.vi"/>
 		<Item Name="DBL Array to STR Array.vi" Type="VI" URL="../DBL Array to STR Array.vi"/>
@@ -87,7 +89,10 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		</Item>
 		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
 		<Item Name="STR Array to DBL.vi" Type="VI" URL="../STR Array to DBL.vi"/>
+		<Item Name="Save Time.vi" Type="VI" URL="../Save Time.vi"/>
 		<Item Name="Voltage Divider Rate.vi" Type="VI" URL="../Voltage Divider Rate.vi"/>
+		<Item Name="Write Txt File.vi" Type="VI" URL="../Write Txt File.vi"/>
+		<Item Name="PC Main Test.vi" Type="VI" URL="../PC Main Test.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -125,6 +130,12 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 				<Item Name="Trim Whitespace__ogtk.vi" Type="VI" URL="/&lt;userlib&gt;/_OpenG.lib/string/string.llb/Trim Whitespace__ogtk.vi"/>
 			</Item>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
+			<Item Name="System" Type="VI" URL="System">
+				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
+			</Item>
+			<Item Name="Microsoft.VisualBasic" Type="Document" URL="Microsoft.VisualBasic">
+				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
+			</Item>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
