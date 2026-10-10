@@ -76,6 +76,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Channel to Display Converter.vi" Type="VI" URL="../Channel to Display Converter.vi"/>
 		<Item Name="Channel to Save.vi" Type="VI" URL="../Channel to Save.vi"/>
 		<Item Name="Check File.vi" Type="VI" URL="../Check File.vi"/>
+		<Item Name="Create Network Stream.vi" Type="VI" URL="../Create Network Stream.vi"/>
 		<Item Name="DBL Array to STR Array.vi" Type="VI" URL="../DBL Array to STR Array.vi"/>
 		<Item Name="Display.vi" Type="VI" URL="../Display.vi"/>
 		<Item Name="Error Text.vi" Type="VI" URL="../Error Text.vi"/>
@@ -102,6 +103,8 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Save Time.vi" Type="VI" URL="../Save Time.vi"/>
 		<Item Name="Voltage Divider Rate.vi" Type="VI" URL="../Voltage Divider Rate.vi"/>
 		<Item Name="Write Txt File.vi" Type="VI" URL="../Write Txt File.vi"/>
+		<Item Name="PC Main TEST.vi" Type="VI" URL="../PC Main TEST.vi"/>
+		<Item Name="Read Network.vi" Type="VI" URL="../Read Network.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
