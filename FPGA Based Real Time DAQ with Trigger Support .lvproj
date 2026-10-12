@@ -48,6 +48,15 @@
 This example needs to be compiled for a specific FPGA target before use.
 
 For information on moving this example to another FPGA target, refer to ni.com/info and enter info code fpgaex.</Property>
+<<<<<<< HEAD
+=======
+	<Property Name="varPersistentID:{05ADEE43-CBBB-484A-B7F2-3703EB7FCFE5}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/FPGA State</Property>
+	<Property Name="varPersistentID:{32DA7E50-2514-4146-87BB-696459EDF8D9}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/Fill Filter</Property>
+	<Property Name="varPersistentID:{98DAF3B8-D40E-4863-B663-140D6DDE7FBC}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/Measurement Loop Count</Property>
+	<Property Name="varPersistentID:{A049279C-4CE1-4DE5-8BC8-8B18E8406057}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/Time Between Measuments</Property>
+	<Property Name="varPersistentID:{C2E5E953-17EE-455C-A51A-F151FFB3F468}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/Stop</Property>
+	<Property Name="varPersistentID:{C835F541-DC3B-4947-AC33-143124B4D3A1}" Type="Ref">/RT CompactRIO/Shared Variables.lvlib/Trigger Out</Property>
+>>>>>>> a988e12 (multiple manual implementalva)
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Property Name="server.app.propertiesEnabled" Type="Bool">true</Property>
