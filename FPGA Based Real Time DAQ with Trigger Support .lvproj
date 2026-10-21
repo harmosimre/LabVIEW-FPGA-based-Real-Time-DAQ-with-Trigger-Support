@@ -107,6 +107,13 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Item Name="Save Time.vi" Type="VI" URL="../Save Time.vi"/>
 		<Item Name="Voltage Divider Rate.vi" Type="VI" URL="../Voltage Divider Rate.vi"/>
 		<Item Name="Write Txt File.vi" Type="VI" URL="../Write Txt File.vi"/>
+		<Item Name="PCTEST.vi" Type="VI" URL="../Documentation/PCTEST.vi"/>
+		<Item Name="Cluster To String.vi" Type="VI" URL="../Cluster To String.vi"/>
+		<Item Name="String To Cluster.vi" Type="VI" URL="../String To Cluster.vi"/>
+		<Item Name="Signal for Header 2.vi" Type="VI" URL="../Signal for Header 2.vi"/>
+		<Item Name="Build Filename from Parameters 2.vi" Type="VI" URL="../Build Filename from Parameters 2.vi"/>
+		<Item Name="Function Generator Continuous 2 .vi" Type="VI" URL="../Function Generator Continuous 2 .vi"/>
+		<Item Name="Read Multiple Measurements File 2.vi" Type="VI" URL="../Read Multiple Measurements File 2.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
@@ -151,6 +158,7 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
 			<Item Name="DBL to FXP.vi" Type="VI" URL="../DBL to FXP.vi"/>
+			<Item Name="Create 0 Delete 0.vi" Type="VI" URL="../Create 0 Delete 0.vi"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
