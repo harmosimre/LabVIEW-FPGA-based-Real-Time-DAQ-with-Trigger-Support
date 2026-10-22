@@ -65,38 +65,40 @@ For information on moving this example to another FPGA target, refer to ni.com/i
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
+		<Item Name="PC SubVI-s" Type="Folder">
+			<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
+			<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
+			<Item Name="Binary File Write.vi" Type="VI" URL="../Binary File Write.vi"/>
+			<Item Name="Build Filename from Parameters.vi" Type="VI" URL="../Build Filename from Parameters.vi"/>
+			<Item Name="Channel to Display Full Continuous.vi" Type="VI" URL="../Channel to Display Full Continuous.vi"/>
+			<Item Name="Channel to Display Converter.vi" Type="VI" URL="../Channel to Display Converter.vi"/>
+			<Item Name="Channel to Save.vi" Type="VI" URL="../Channel to Save.vi"/>
+			<Item Name="Cluster To String.vi" Type="VI" URL="../Cluster To String.vi"/>
+			<Item Name="Check File.vi" Type="VI" URL="../Check File.vi"/>
+			<Item Name="Create 0 Delete 0.vi" Type="VI" URL="../Create 0 Delete 0.vi"/>
+			<Item Name="Create Network Stream.vi" Type="VI" URL="../Create Network Stream.vi"/>
+			<Item Name="DBL Array to STR Array.vi" Type="VI" URL="../DBL Array to STR Array.vi"/>
+			<Item Name="Display.vi" Type="VI" URL="../Display.vi"/>
+			<Item Name="Error Text.vi" Type="VI" URL="../Error Text.vi"/>
+			<Item Name="Function Generator Continuous.vi" Type="VI" URL="../Function Generator Continuous.vi"/>
+			<Item Name="FXP to DBL.vi" Type="VI" URL="../FXP to DBL.vi"/>
+			<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
+			<Item Name="Read Parameters From File.vi" Type="VI" URL="../Read Parameters From File.vi"/>
+			<Item Name="Read Multiple Measurements File.vi" Type="VI" URL="../Read Multiple Measurements File.vi"/>
+			<Item Name="Read Network.vi" Type="VI" URL="../Read Network.vi"/>
+			<Item Name="Resistance.vi" Type="VI" URL="../Resistance.vi"/>
+			<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
+			<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
+			<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
+			<Item Name="Sparsify PSD.vi" Type="VI" URL="../Sparsify PSD.vi"/>
+			<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
+			<Item Name="STR Array to DBL.vi" Type="VI" URL="../STR Array to DBL.vi"/>
+			<Item Name="String To Cluster.vi" Type="VI" URL="../String To Cluster.vi"/>
+			<Item Name="Save Time.vi" Type="VI" URL="../Save Time.vi"/>
+			<Item Name="Voltage Divider Rate.vi" Type="VI" URL="../Voltage Divider Rate.vi"/>
+			<Item Name="Write Txt File.vi" Type="VI" URL="../Write Txt File.vi"/>
+		</Item>
 		<Item Name="PC Main.vi" Type="VI" URL="../PC Main.vi"/>
-		<Item Name="Amplification.vi" Type="VI" URL="../Amplification.vi"/>
-		<Item Name="Array To Waveform.vi" Type="VI" URL="../Array To Waveform.vi"/>
-		<Item Name="Binary File Write.vi" Type="VI" URL="../Binary File Write.vi"/>
-		<Item Name="Build Filename from Parameters.vi" Type="VI" URL="../Build Filename from Parameters.vi"/>
-		<Item Name="Channel to Display Full Continuous.vi" Type="VI" URL="../Channel to Display Full Continuous.vi"/>
-		<Item Name="Channel to Display Converter.vi" Type="VI" URL="../Channel to Display Converter.vi"/>
-		<Item Name="Channel to Save.vi" Type="VI" URL="../Channel to Save.vi"/>
-		<Item Name="Cluster To String.vi" Type="VI" URL="../Cluster To String.vi"/>
-		<Item Name="Check File.vi" Type="VI" URL="../Check File.vi"/>
-		<Item Name="Create 0 Delete 0.vi" Type="VI" URL="../Create 0 Delete 0.vi"/>
-		<Item Name="Create Network Stream.vi" Type="VI" URL="../Create Network Stream.vi"/>
-		<Item Name="DBL Array to STR Array.vi" Type="VI" URL="../DBL Array to STR Array.vi"/>
-		<Item Name="Display.vi" Type="VI" URL="../Display.vi"/>
-		<Item Name="Error Text.vi" Type="VI" URL="../Error Text.vi"/>
-		<Item Name="Function Generator Continuous.vi" Type="VI" URL="../Function Generator Continuous.vi"/>
-		<Item Name="FXP to DBL.vi" Type="VI" URL="../FXP to DBL.vi"/>
-		<Item Name="Header.vi" Type="VI" URL="../Header.vi"/>
-		<Item Name="Read Parameters From File.vi" Type="VI" URL="../Read Parameters From File.vi"/>
-		<Item Name="Read Multiple Measurements File.vi" Type="VI" URL="../Read Multiple Measurements File.vi"/>
-		<Item Name="Read Network.vi" Type="VI" URL="../Read Network.vi"/>
-		<Item Name="Resistance.vi" Type="VI" URL="../Resistance.vi"/>
-		<Item Name="Sampling Rate Selector.vi" Type="VI" URL="../Sampling Rate Selector.vi"/>
-		<Item Name="Segment.vi" Type="VI" URL="../Segment.vi"/>
-		<Item Name="Signal for Header.vi" Type="VI" URL="../Signal for Header.vi"/>
-		<Item Name="Sparsify PSD.vi" Type="VI" URL="../Sparsify PSD.vi"/>
-		<Item Name="Sparsify 5 Array.vi" Type="VI" URL="../Sparsify 5 Array.vi"/>
-		<Item Name="STR Array to DBL.vi" Type="VI" URL="../STR Array to DBL.vi"/>
-		<Item Name="String To Cluster.vi" Type="VI" URL="../String To Cluster.vi"/>
-		<Item Name="Save Time.vi" Type="VI" URL="../Save Time.vi"/>
-		<Item Name="Voltage Divider Rate.vi" Type="VI" URL="../Voltage Divider Rate.vi"/>
-		<Item Name="Write Txt File.vi" Type="VI" URL="../Write Txt File.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="NI_AALBase.lvlib" Type="Library" URL="/&lt;vilib&gt;/Analysis/NI_AALBase.lvlib"/>
@@ -209,6 +211,13 @@ InactivityTimeout 60
 		<Property Name="target.webservices.SecurityAPIKey" Type="Str">PqVr/ifkAQh+lVrdPIykXlFvg12GhhQFR8H9cUhphgg=:pTe9HRlQuMfJxAG6QCGq7UvoUpJzAzWGKy5SbZ+roSU=</Property>
 		<Property Name="target.webservices.ValidTimestampWindow" Type="Int">15</Property>
 		<Property Name="TargetOSID" Type="Str">VxWorks-PPC603</Property>
+		<Item Name="RT SubVI-s" Type="Folder">
+			<Item Name="DBL to FXP.vi" Type="VI" URL="../DBL to FXP.vi"/>
+			<Item Name="STR Array to DBL.vi" Type="VI" URL="../STR Array to DBL.vi"/>
+			<Item Name="String To Cluster.vi" Type="VI" URL="../String To Cluster.vi"/>
+		</Item>
+		<Item Name="RT Main.vi" Type="VI" URL="../RT Main.vi"/>
+		<Item Name="Shared Variables.lvlib" Type="Library" URL="../Shared Variables.lvlib"/>
 		<Item Name="Chassis" Type="cRIO Chassis">
 			<Property Name="crio.ProgrammingMode" Type="Str">fpga</Property>
 			<Property Name="crio.ResourceID" Type="Str">RIO0</Property>
@@ -1023,11 +1032,6 @@ InactivityTimeout 60
 				</Item>
 			</Item>
 		</Item>
-		<Item Name="RT Main.vi" Type="VI" URL="../RT Main.vi"/>
-		<Item Name="DBL to FXP.vi" Type="VI" URL="../DBL to FXP.vi"/>
-		<Item Name="STR Array to DBL.vi" Type="VI" URL="../STR Array to DBL.vi"/>
-		<Item Name="String To Cluster.vi" Type="VI" URL="../String To Cluster.vi"/>
-		<Item Name="Shared Variables.lvlib" Type="Library" URL="../Shared Variables.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Error Cluster From Error Code.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Cluster From Error Code.vi"/>
